@@ -11,6 +11,7 @@ Waiting list management when seats are full
 View, search, update, and cancel bookings
 Check seat availability in real-time
 View personal booking history
+
 🛠️ Admin
 View all bookings (forward & reverse using DLL)
 Search bookings by ID, name, or destination
@@ -19,17 +20,20 @@ Modify seat capacity
 Override booking updates
 View waiting list
 Generate reports (occupancy, cancellations, etc.)
+
 ⚙️ Core Concepts Used
 Structures & Arrays → for users and flights
 Doubly Linked List → for dynamic ticket storage
 Dynamic Memory Allocation (malloc)
 String handling & validation
 Menu-driven CLI system
+
 🧠 Logic Highlights
 Tickets are assigned BOOKED or WAITING based on seat availability
 Seat count is dynamically tracked per flight
 Deleting a flight automatically cancels related bookings
 Admin can traverse bookings both forward and backward
+
 🚀 Purpose
 Designed as a Data Structures and C Programming project to demonstrate real-world application of linked lists and system design logic.
 
